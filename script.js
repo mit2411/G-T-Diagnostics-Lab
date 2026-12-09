@@ -243,7 +243,7 @@ const defaultReviews = [
         id: 'seed-10',
         name: 'Abhishek Sheth',
         rating: 5,
-        text: 'Very well trained staff. Experts in taking blood sample of kids also. Almost all tests are done here at very economical rate. Discounted rates of other labs are higher than the rack rates of Ashirvad lab randesan, Raksha Medam or any senior staff is always present and reviews reports and consults patients if needed.',
+        text: 'Very well trained staff. Experts in taking blood sample of kids also. Almost all tests are done here at very economical rate. Discounted rates of other labs are higher than the rack rates of G&T Diagnostics Lab randesan, Raksha Medam or any senior staff is always present and reviews reports and consults patients if needed.',
         date: new Date(Date.now() - 20 * 86400000).toISOString()
     },
     {
