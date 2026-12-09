@@ -6,36 +6,42 @@
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('nav-links');
 
-hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-    hamburger.classList.toggle('open');
-});
-
-document.querySelectorAll('#nav-links a').forEach(link => {
-    link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        hamburger.classList.remove('open');
+if (hamburger && navLinks) {
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        hamburger.classList.toggle('open');
     });
-});
+
+    document.querySelectorAll('#nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            hamburger.classList.remove('open');
+        });
+    });
+}
 
 /* ===== 2. STICKY HEADER SHADOW ===== */
 const headerEl = document.getElementById('header');
-window.addEventListener('scroll', () => {
-    headerEl.classList.toggle('scrolled', window.scrollY > 20);
-});
+if (headerEl) {
+    window.addEventListener('scroll', () => {
+        headerEl.classList.toggle('scrolled', window.scrollY > 20);
+    });
+}
 
 /* ===== 3. ACTIVE NAV LINK ===== */
 const sections = document.querySelectorAll('section[id]');
 const navItems = document.querySelectorAll('.nav-link');
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(sec => {
-        if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
+if (sections.length && navItems.length) {
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(sec => {
+            if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
+        });
+        navItems.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
     });
-    navItems.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
-    });
-});
+}
 
 /* ===== 4. SMOOTH SCROLL ===== */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -52,126 +58,123 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 /* ===== 6. SCROLL REVEAL ===== */
 const revealElements = document.querySelectorAll('.reveal');
-const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            revealObserver.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.12 });
-
-revealElements.forEach(el => revealObserver.observe(el));
-
-/* ===== 7. FAQ ACCORDION ===== */
-document.querySelectorAll('.faq-question').forEach(btn => {
-    btn.addEventListener('click', () => {
-        const item = btn.parentElement;
-        document.querySelectorAll('.faq-item').forEach(i => {
-            if (i !== item) i.classList.remove('open');
+if (revealElements.length) {
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
         });
-        item.classList.toggle('open');
-    });
-});
+    }, { threshold: 0.12 });
+    revealElements.forEach(el => revealObserver.observe(el));
+}
 
 /* ===== 8. BOOKING FORM (WhatsApp) ===== */
 const bookingForm = document.getElementById('booking-form');
 const successPopup = document.getElementById('success-popup');
 const LAB_WHATSAPP_NUMBER = '919998210009';
 
-const dateInput = document.getElementById('date');
-const today = new Date().toISOString().split('T')[0];
-dateInput.min = today;
+if (bookingForm) {
+    const dateInput = document.getElementById('date');
+    const today = new Date().toISOString().split('T')[0];
+    if (dateInput) dateInput.min = today;
 
-const phoneInput = document.getElementById('phone');
-phoneInput.addEventListener('input', () => {
-    phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 10);
-});
-
-function setError(id, msg) {
-    const errEl = document.getElementById('err-' + id);
-    const inputEl = document.getElementById(id);
-    if (errEl) errEl.textContent = msg || '';
-    if (inputEl) inputEl.classList.toggle('invalid', !!msg);
-}
-
-function clearBookingErrors() {
-    ['name', 'phone', 'test', 'date'].forEach(id => setError(id, ''));
-}
-
-function validateBooking() {
-    clearBookingErrors();
-    let valid = true;
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const test = document.getElementById('test-type').value;
-    const date = document.getElementById('date').value;
-
-    if (name.length < 3) { setError('name', 'Please enter your full name (min 3 characters).'); valid = false; }
-    if (!/^[6-9]\d{9}$/.test(phone)) { setError('phone', 'Enter a valid 10-digit Indian mobile number.'); valid = false; }
-    if (!test) { setError('test', 'Please select a test.'); valid = false; }
-    if (!date) { setError('date', 'Choose a date.'); valid = false; }
-    else if (date < today) { setError('date', 'Date cannot be in the past.'); valid = false; }
-
-    return valid;
-}
-
-bookingForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (!validateBooking()) {
-        const firstErr = bookingForm.querySelector('.invalid');
-        if (firstErr) firstErr.focus();
-        return;
+    const phoneInput = document.getElementById('phone');
+    if (phoneInput) {
+        phoneInput.addEventListener('input', () => {
+            phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+        });
     }
 
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const test = document.getElementById('test-type').value;
-    const date = document.getElementById('date').value;
-    const prettyDate = new Date(date).toLocaleDateString('en-IN', {
-        day: '2-digit', month: 'short', year: 'numeric'
+    function setError(id, msg) {
+        const errEl = document.getElementById('err-' + id);
+        const inputEl = document.getElementById(id);
+        if (errEl) errEl.textContent = msg || '';
+        if (inputEl) inputEl.classList.toggle('invalid', !!msg);
+    }
+
+    function clearBookingErrors() {
+        ['name', 'phone', 'test', 'date'].forEach(id => setError(id, ''));
+    }
+
+    function validateBooking() {
+        clearBookingErrors();
+        let valid = true;
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const test = document.getElementById('test-type').value;
+        const date = document.getElementById('date').value;
+
+        if (name.length < 3) { setError('name', 'Please enter your full name (min 3 characters).'); valid = false; }
+        if (!/^[6-9]\d{9}$/.test(phone)) { setError('phone', 'Enter a valid 10-digit Indian mobile number.'); valid = false; }
+        if (!test) { setError('test', 'Please select a test.'); valid = false; }
+        if (!date) { setError('date', 'Choose a date.'); valid = false; }
+        else if (date < today) { setError('date', 'Date cannot be in the past.'); valid = false; }
+
+        return valid;
+    }
+
+    bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateBooking()) {
+            const firstErr = bookingForm.querySelector('.invalid');
+            if (firstErr) firstErr.focus();
+            return;
+        }
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const test = document.getElementById('test-type').value;
+        const date = document.getElementById('date').value;
+        const prettyDate = new Date(date).toLocaleDateString('en-IN', {
+            day: '2-digit', month: 'short', year: 'numeric'
+        });
+
+        const message =
+            `*New Booking — G&T Diagnostics Lab*%0A%0A` +
+            `👤 *Name:* ${name}%0A` +
+            `📱 *Phone:* ${phone}%0A` +
+            `🧪 *Test:* ${test}%0A` +
+            `📅 *Date:* ${prettyDate}%0A%0A` +
+            `Please confirm my home collection slot.`;
+
+        const waURL = `https://wa.me/${LAB_WHATSAPP_NUMBER}?text=${message}`;
+
+        if (successPopup) successPopup.classList.add('show');
+        setTimeout(() => {
+            window.open(waURL, '_blank');
+            if (successPopup) successPopup.classList.remove('show');
+            bookingForm.reset();
+            clearBookingErrors();
+        }, 1800);
     });
 
-    const message =
-        `*New Booking — G&T Diagnostics Lab*%0A%0A` +
-        `👤 *Name:* ${name}%0A` +
-        `📱 *Phone:* ${phone}%0A` +
-        `🧪 *Test:* ${test}%0A` +
-        `📅 *Date:* ${prettyDate}%0A%0A` +
-        `Please confirm my home collection slot.`;
-
-    const waURL = `https://wa.me/${LAB_WHATSAPP_NUMBER}?text=${message}`;
-
-    successPopup.classList.add('show');
-    setTimeout(() => {
-        window.open(waURL, '_blank');
-        successPopup.classList.remove('show');
-        bookingForm.reset();
-        clearBookingErrors();
-    }, 1800);
-});
-
-successPopup.addEventListener('click', (e) => {
-    if (e.target === successPopup) successPopup.classList.remove('show');
-});
+    if (successPopup) {
+        successPopup.addEventListener('click', (e) => {
+            if (e.target === successPopup) successPopup.classList.remove('show');
+        });
+    }
+}
 
 /* ===== 9. BACK TO TOP ===== */
 const backToTop = document.getElementById('backToTop');
-window.addEventListener('scroll', () => {
-    backToTop.classList.toggle('show', window.scrollY > 500);
-});
-backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-});
+if (backToTop) {
+    window.addEventListener('scroll', () => {
+        backToTop.classList.toggle('show', window.scrollY > 500);
+    });
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+}
 
 /* ============================================================
-   10. LIVE REVIEW SYSTEM (Updated with all provided reviews)
+   10. LIVE REVIEW SYSTEM
 ============================================================ */
 
 const REVIEWS_KEY = 'gt_lab_reviews_v5';
 const MAX_REVIEWS = 50;
 
-// તમે મોકલેલા ફોટાઓમાંથી બધા જ રિવ્યુઝ
 const defaultReviews = [
     {
         id: 'seed-1',
@@ -259,7 +262,6 @@ const defaultReviews = [
     }
 ];
 
-// --- Utilities ---
 function escapeHtml(str) {
     return String(str)
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -292,7 +294,6 @@ function starString(rating) {
     return '★'.repeat(rating) + '☆'.repeat(5 - rating);
 }
 
-// --- Storage ---
 function loadReviews() {
     try {
         const raw = localStorage.getItem(REVIEWS_KEY);
@@ -320,7 +321,6 @@ function addReview(review) {
     return reviews;
 }
 
-// --- Renderer ---
 let sliderSlides = [];
 let sliderDots = [];
 let currentSlide = 0;
@@ -412,7 +412,6 @@ const prevBtn = document.getElementById('prevBtn');
 if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
 if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
 
-// --- Star input ---
 const starInput = document.getElementById('star-input');
 let selectedRating = 0;
 
@@ -428,7 +427,8 @@ if (starInput) {
             selectedRating = i + 1;
             starInput.dataset.rating = selectedRating;
             paintStars(selectedRating);
-            document.getElementById('err-review-rating').textContent = '';
+            const err = document.getElementById('err-review-rating');
+            if (err) err.textContent = '';
         });
         star.addEventListener('mouseenter', () => {
             stars.forEach((s, idx) => s.classList.toggle('hover', idx <= i));
@@ -439,15 +439,14 @@ if (starInput) {
     });
 }
 
-// --- Char counter ---
 const reviewText = document.getElementById('review-text');
 if (reviewText) {
     reviewText.addEventListener('input', () => {
-        document.getElementById('char-count').textContent = reviewText.value.length;
+        const cc = document.getElementById('char-count');
+        if (cc) cc.textContent = reviewText.value.length;
     });
 }
 
-// --- Toggle form ---
 const toggleReviewBtn = document.getElementById('toggle-review-btn');
 const reviewForm = document.getElementById('review-form');
 
@@ -464,7 +463,6 @@ if (toggleReviewBtn && reviewForm) {
     });
 }
 
-// --- Submit review ---
 if (reviewForm) {
     reviewForm.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -518,9 +516,10 @@ if (reviewForm) {
         reviewForm.style.display = 'none';
         toggleReviewBtn.innerHTML = '<i class="fas fa-plus"></i> Write a Review';
 
-        document.getElementById('testimonials').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const testi = document.getElementById('testimonials');
+        if (testi) testi.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 }
 
-// --- Initial render ---
+/* --- Initial render --- */
 renderReviews();
