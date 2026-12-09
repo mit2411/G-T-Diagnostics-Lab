@@ -208,7 +208,7 @@ const defaultReviews = [
         id: 'seed-5',
         name: 'Tpzindia',
         rating: 5,
-        text: 'I am incredibly grateful to Ashirvad Pathology for their exceptional service and support. The staff here is not only professional but also very compassionate and understanding. They provided me with the right advice and made the entire process smooth and stress-free. Their commitment to patient care is evident in every interaction.',
+        text: 'I am incredibly grateful to G&T Diagnostics Lab for their exceptional service and support. The staff here is not only professional but also very compassionate and understanding. They provided me with the right advice and made the entire process smooth and stress-free. Their commitment to patient care is evident in every interaction.',
         date: new Date(Date.now() - 10 * 86400000).toISOString()
     },
     {
