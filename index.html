@@ -24,15 +24,15 @@
     <header id="header">
         <div class="container nav-container">
             <a href="#home" class="logo">
-                <!-- Company Logo (Unchanged) -->
                 <img src="logo.png" alt="G&T Diagnostics Lab Logo" class="header-logo">
             </a>
             <nav>
                 <ul id="nav-links">
                     <li><a href="#home" class="nav-link active">Home</a></li>
                     <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#profile" class="nav-link">Our Profile</a></li>
                     <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#equipment" class="nav-link">Equipment</a></li>
                     <li><a href="#testimonials" class="nav-link">Reviews</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                     <li><a href="#booking" class="btn-nav"><i class="fas fa-calendar-check"></i> Book Test</a></li>
@@ -46,13 +46,8 @@
 
     <!-- HERO -->
     <section id="home" class="hero">
-        <div class="hero-bg-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-        </div>
         <div class="container hero-content">
             <div class="hero-text reveal">
-                <!-- Badge Removed as requested -->
                 <h1>Precision Reports.<br><span class="gradient-text">Trusted Care.</span></h1>
                 <p>G&T Diagnostics Lab delivers accurate diagnostic reports with free home sample collection and quick WhatsApp delivery — your health, our priority.</p>
                 <div class="hero-buttons">
@@ -67,7 +62,6 @@
             </div>
             <div class="hero-visual reveal">
                 <div class="hero-card">
-                    <!-- Company Logo in Hero Section (Unchanged) -->
                     <div class="hero-logo-card">
                         <img src="logo.png" alt="G&T Diagnostics Lab" class="hero-logo-img">
                     </div>
@@ -101,6 +95,40 @@
                 <div class="about-visual reveal">
                     <div class="about-card">
                         <i class="fas fa-vials"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR PROFILE (New Section with Photo) -->
+    <section id="profile" class="profile">
+        <div class="container">
+            <div class="section-title reveal">
+                <span class="eyebrow">Our Profile</span>
+                <h2>Welcome to Our Facility</h2>
+                <p class="subtitle">Clean, hygienic, and patient-friendly environment</p>
+            </div>
+            <div class="profile-content">
+                <div class="profile-image reveal">
+                    <!-- તમે મોકલેલો લેબનો ફોટો અહીં છે -->
+                    <img src="reception.jpg" alt="G&T Diagnostics Lab Reception">
+                </div>
+                <div class="profile-text reveal">
+                    <h3>Why Choose Us?</h3>
+                    <p>We take pride in our infrastructure. Our laboratory is designed to provide maximum comfort to our patients while maintaining the highest standards of hygiene and safety.</p>
+                    <p>From our welcoming reception area to our advanced testing rooms, every corner is optimized for a smooth and stress-free experience.</p>
+                    <div class="profile-stats">
+                        <div class="p-stat">
+                            <i class="fas fa-award"></i>
+                            <h4>Trusted Lab</h4>
+                            <p>In Randesan Area</p>
+                        </div>
+                        <div class="p-stat">
+                            <i class="fas fa-smile"></i>
+                            <h4>Patient First</h4>
+                            <p>Caring Staff</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -160,41 +188,34 @@
         </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="faq">
+    <!-- EQUIPMENT (New Section) -->
+    <section id="equipment" class="equipment">
         <div class="container">
             <div class="section-title reveal">
-                <span class="eyebrow">FAQ</span>
-                <h2>Frequently Asked Questions</h2>
+                <span class="eyebrow">Our Equipments</span>
+                <h2>Advanced Technology</h2>
+                <p class="subtitle">Precision and accuracy in every test</p>
             </div>
-            <div class="faq-list reveal">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How do I book a home sample collection?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer"><p>Fill the "Book a Test" form on this page. Your request goes straight to our WhatsApp, and we confirm your slot within 15 minutes.</p></div>
+            <div class="equip-grid">
+                <div class="equip-card reveal">
+                    <div class="equip-icon"><i class="fas fa-microscope"></i></div>
+                    <h3>Microscopes</h3>
+                    <p>High-resolution binocular microscopes for detailed cellular analysis.</p>
                 </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Is home collection free?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer"><p>Yes! Home sample collection is 100% free for orders above ₹500 in Gandhinagar.</p></div>
+                <div class="equip-card reveal">
+                    <div class="equip-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Auto Analyzers</h3>
+                    <p>Fully automated biochemistry analyzers for fast and error-free reports.</p>
                 </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>When will I get my reports?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer"><p>Most routine reports are delivered within 24 hours on WhatsApp. Specialized tests may take 48–72 hours.</p></div>
+                <div class="equip-card reveal">
+                    <div class="equip-icon"><i class="fas fa-temperature-low"></i></div>
+                    <h3>Centrifuges & Storage</h3>
+                    <p>Temperature-controlled storage and high-speed centrifuges for sample integrity.</p>
                 </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Do I need to fast before the test?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer"><p>It depends on the test. For fasting sugar and lipid profile, 8–12 hours fasting is recommended. Our staff will guide you when confirming your slot.</p></div>
+                <div class="equip-card reveal">
+                    <div class="equip-icon"><i class="fas fa-syringe"></i></div>
+                    <h3>Sterilized Kits</h3>
+                    <p>Single-use, sterile vacutainers and swabs ensuring zero cross-contamination.</p>
                 </div>
             </div>
         </div>
@@ -354,7 +375,6 @@
     <footer>
         <div class="container footer-content">
             <div class="footer-col">
-                <!-- Company Logo in Footer (Unchanged) -->
                 <img src="logo.png" alt="G&T Diagnostics Lab Logo" class="footer-logo">
                 <p>Trusted diagnostic care for Gandhinagar families — accurate reports, honest service.</p>
             </div>
