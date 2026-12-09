@@ -1,5 +1,5 @@
 /* ============================================================
-   MEET PATHOLOGY LABORATORY — Full JavaScript
+   G&T DIAGNOSTICS LAB — Full JavaScript
    All features working: menu, slider, booking, live reviews
 ============================================================ */
 
@@ -107,8 +107,8 @@ document.querySelectorAll('.faq-question').forEach(btn => {
 const bookingForm = document.getElementById('booking-form');
 const successPopup = document.getElementById('success-popup');
 
-// ⚠️ Lab ka WhatsApp number (country code + number, no +, no space)
-const LAB_WHATSAPP_NUMBER = '917096660937';
+// ⚠️ G&T Diagnostics Lab ka WhatsApp number (country code + number, no +, no space)
+const LAB_WHATSAPP_NUMBER = '919998210009';
 
 const dateInput = document.getElementById('date');
 const today = new Date().toISOString().split('T')[0];
@@ -164,7 +164,7 @@ bookingForm.addEventListener('submit', (e) => {
     });
 
     const message =
-        `*New Booking — Meet Pathology Lab*%0A%0A` +
+        `*New Booking — G&T Diagnostics Lab*%0A%0A` +
         `👤 *Name:* ${name}%0A` +
         `📱 *Phone:* ${phone}%0A` +
         `🧪 *Test:* ${test}%0A` +
@@ -199,7 +199,7 @@ backToTop.addEventListener('click', () => {
    10. LIVE REVIEW SYSTEM
 ═══════════════════════════════════════════════════════════ */
 
-const REVIEWS_KEY = 'meet_lab_reviews_v1';
+const REVIEWS_KEY = 'gt_lab_reviews_v1';
 const MAX_REVIEWS = 50;
 
 const defaultReviews = [
@@ -207,7 +207,7 @@ const defaultReviews = [
         id: 'seed-1',
         name: 'Ramesh Patel',
         rating: 5,
-        text: 'I have been visiting Meet Lab for years. Their reports are always accurate and delivered on time. Staff is polite and professional. Highly recommended!',
+        text: 'I have been visiting G&T Diagnostics Lab for years. Their reports are always accurate and delivered on time. Staff is polite and professional. Highly recommended!',
         date: new Date(Date.now() - 2 * 86400000).toISOString()
     },
     {
