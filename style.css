@@ -40,6 +40,43 @@ section { padding: 100px 0; position: relative; }
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 
+/* ===== LOGO STYLES ===== */
+.header-logo {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+}
+
+.hero-logo-card {
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    border-radius: 32px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 30px 60px -15px rgba(8, 145, 178, 0.25);
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-logo-img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    z-index: 1;
+}
+
+.footer-logo {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
 /* ===== TOP BAR ===== */
 .topbar {
     background: linear-gradient(90deg, var(--primary-dark), var(--primary));
@@ -67,7 +104,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 14px 0;
+    padding: 10px 0;
     transition: all var(--transition);
     border-bottom: 1px solid transparent;
 }
@@ -86,35 +123,7 @@ header.scrolled {
 
 .logo { display: flex; align-items: center; gap: 12px; }
 
-.logo-icon {
-    width: 46px;
-    height: 46px;
-    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    color: #fff;
-    font-size: 1.35rem;
-    box-shadow: 0 8px 20px rgba(8, 145, 178, 0.3);
-}
-
-.logo-text h1 {
-    font-size: 1.4rem;
-    font-weight: 800;
-    color: var(--primary-dark);
-    line-height: 1;
-    letter-spacing: -0.5px;
-}
-
-.logo-text span {
-    font-size: 0.72rem;
-    color: var(--text-light);
-    font-weight: 600;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    display: block;
-    margin-top: 2px;
-}
+/* (જૂનો લોગો આઈકોન કોડ હટાવી દીધો છે) */
 
 nav ul {
     display: flex;
@@ -338,32 +347,6 @@ nav ul {
     position: relative;
 }
 
-.hero-card-inner {
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-    border-radius: 40px;
-    display: grid;
-    place-items: center;
-    box-shadow: 0 30px 60px -15px rgba(8, 145, 178, 0.4);
-    position: relative;
-    overflow: hidden;
-}
-
-.hero-card-inner::before {
-    content: "";
-    position: absolute;
-    inset: 20px;
-    border: 1.5px dashed rgba(255, 255, 255, 0.25);
-    border-radius: 24px;
-}
-
-.hero-card-inner > i {
-    font-size: 9rem;
-    color: rgba(255, 255, 255, 0.9);
-    z-index: 1;
-}
-
 .floating-badge {
     position: absolute;
     background: #fff;
@@ -381,9 +364,9 @@ nav ul {
 }
 
 .floating-badge i { color: var(--primary); }
-.fb-1 { top: 12%; left: -25px; }
-.fb-2 { bottom: 22%; right: -25px; animation-delay: 1.2s; }
-.fb-3 { top: 55%; left: -30px; animation-delay: 2.2s; }
+.fb-1 { top: 10%; left: -25px; }
+.fb-2 { bottom: 15%; right: -25px; animation-delay: 1.2s; }
+.fb-3 { top: 50%; left: -30px; animation-delay: 2.2s; }
 
 @keyframes float {
     0%, 100% { transform: translateY(0); }
@@ -1443,13 +1426,14 @@ footer {
     .btn-toggle-review { justify-content: center; }
     .testimonial-card { padding: 30px 22px; }
     .slider-dots .dot.active { width: 22px; }
+    .header-logo { height: 45px; }
 }
 
 @media (max-width: 480px) {
     .container { padding: 0 18px; }
-    .logo-text h1 { font-size: 1.2rem; }
-    .logo-text span { font-size: 0.66rem; }
-    .logo-icon { width: 42px; height: 42px; font-size: 1.2rem; }
+    .header-logo { height: 38px; }
+    .hero-logo-card { padding: 10px; }
+    .footer-logo { height: 60px; }
     .hero-text h1 { font-size: 1.9rem; }
     .hero-text p { font-size: 1rem; }
     .testimonial-card p { font-size: 0.95rem; }
