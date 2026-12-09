@@ -180,7 +180,7 @@ const defaultReviews = [
         id: 'seed-1',
         name: 'Maya Pathak',
         rating: 5,
-        text: 'I am regular customer of ashirvad lab from 2012 i am cancer patient.services are best of best. all staffs are caring and polite thank you',
+        text: 'I am regular customer of G&T Diagnostics Lab from 2012 i am cancer patient.services are best of best. all staffs are caring and polite thank you',
         date: new Date(Date.now() - 2 * 86400000).toISOString()
     },
     {
