@@ -173,37 +173,38 @@ backToTop.addEventListener('click', () => {
    10. LIVE REVIEW SYSTEM
 ═══════════════════════════════════════════════════════════ */
 
-const REVIEWS_KEY = 'gt_lab_reviews_v3';
+const REVIEWS_KEY = 'gt_lab_reviews_v4';
 const MAX_REVIEWS = 50;
 
+// Real reviews from Ashirvad Pathology website
 const defaultReviews = [
     {
         id: 'seed-1',
         name: 'Ramesh Patel',
         rating: 5,
-        text: 'I am a regular customer of G&T Diagnostics Lab since 2012. I am a cancer patient, and the services here are the best of the best. All the staff are caring and polite. Thank you.',
-        date: new Date(Date.now() - 3 * 86400000).toISOString()
+        text: 'I am regular customer of ashirvad lab from 2012 i am cancer patient.services are best of best. all staffs are caring and polite thank you',
+        date: new Date(Date.now() - 2 * 86400000).toISOString()
     },
     {
         id: 'seed-2',
         name: 'Sneha Mehta',
         rating: 5,
-        text: 'Satisfied. Reports were delivered before time. The staff is very helpful, polite, and supportive. The lab is clean and well maintained. Overall a very good experience.',
-        date: new Date(Date.now() - 8 * 86400000).toISOString()
+        text: 'Satisfied. Reports delivered before time. Staff very helpful, polite and supportive. Lab clean and well maintained. Overall a very good experience. Thank you',
+        date: new Date(Date.now() - 5 * 86400000).toISOString()
     },
     {
         id: 'seed-3',
         name: 'Jignesh Trivedi',
         rating: 5,
         text: 'I had a great experience with this laboratory in Gandhinagar. The convenience of receiving reports via WhatsApp is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar.',
-        date: new Date(Date.now() - 12 * 86400000).toISOString()
+        date: new Date(Date.now() - 10 * 86400000).toISOString()
     },
     {
         id: 'seed-4',
         name: 'Anil Kumar',
         rating: 3,
-        text: 'Experience is okay, but you should send the report on WhatsApp of the registered mobile number. It is a popular way of communication nowadays, and many people are not comfortable using email IDs.',
-        date: new Date(Date.now() - 20 * 86400000).toISOString()
+        text: 'Experience is ok, but you should send the report on WhatsApp of registered mobile number as it is a popular way of communication now a days and generally many people neither have email addresses nor they are that much comfortable in using the mail ID.',
+        date: new Date(Date.now() - 18 * 86400000).toISOString()
     }
 ];
 
