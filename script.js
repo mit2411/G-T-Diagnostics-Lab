@@ -1,6 +1,5 @@
 /* ============================================================
    G&T DIAGNOSTICS LAB — Full JavaScript
-   All features working: menu, slider, booking, live reviews
 ============================================================ */
 
 /* ===== 1. MOBILE MENU ===== */
@@ -51,8 +50,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-/* ===== 5. ANIMATED COUNTERS (Removed as per request) ===== */
-
 /* ===== 6. SCROLL REVEAL ===== */
 const revealElements = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver((entries) => {
@@ -80,8 +77,6 @@ document.querySelectorAll('.faq-question').forEach(btn => {
 /* ===== 8. BOOKING FORM (WhatsApp) ===== */
 const bookingForm = document.getElementById('booking-form');
 const successPopup = document.getElementById('success-popup');
-
-// ⚠️ G&T Diagnostics Lab WhatsApp number
 const LAB_WHATSAPP_NUMBER = '919998210009';
 
 const dateInput = document.getElementById('date');
@@ -169,42 +164,98 @@ backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-/* ═══════════════════════════════════════════════════════════
-   10. LIVE REVIEW SYSTEM
-═══════════════════════════════════════════════════════════ */
+/* ============================================================
+   10. LIVE REVIEW SYSTEM (Updated with all provided reviews)
+============================================================ */
 
-const REVIEWS_KEY = 'gt_lab_reviews_v4';
+const REVIEWS_KEY = 'gt_lab_reviews_v5';
 const MAX_REVIEWS = 50;
 
-// Real reviews from Ashirvad Pathology website
+// તમે મોકલેલા ફોટાઓમાંથી બધા જ રિવ્યુઝ
 const defaultReviews = [
     {
         id: 'seed-1',
-        name: 'Ramesh Patel',
+        name: 'Maya Pathak',
         rating: 5,
         text: 'I am regular customer of ashirvad lab from 2012 i am cancer patient.services are best of best. all staffs are caring and polite thank you',
         date: new Date(Date.now() - 2 * 86400000).toISOString()
     },
     {
         id: 'seed-2',
-        name: 'Sneha Mehta',
+        name: 'Hitesh Shamwani',
         rating: 5,
         text: 'Satisfied. Reports delivered before time. Staff very helpful, polite and supportive. Lab clean and well maintained. Overall a very good experience. Thank you',
-        date: new Date(Date.now() - 5 * 86400000).toISOString()
+        date: new Date(Date.now() - 4 * 86400000).toISOString()
     },
     {
         id: 'seed-3',
-        name: 'Jignesh Trivedi',
+        name: 'Kuldeep Rathod',
         rating: 5,
         text: 'I had a great experience with this laboratory in Gandhinagar. The convenience of receiving reports via WhatsApp is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar.',
-        date: new Date(Date.now() - 10 * 86400000).toISOString()
+        date: new Date(Date.now() - 6 * 86400000).toISOString()
     },
     {
         id: 'seed-4',
-        name: 'Anil Kumar',
-        rating: 3,
+        name: 'Manoj Thakker',
+        rating: 5,
         text: 'Experience is ok, but you should send the report on WhatsApp of registered mobile number as it is a popular way of communication now a days and generally many people neither have email addresses nor they are that much comfortable in using the mail ID.',
+        date: new Date(Date.now() - 8 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-5',
+        name: 'Tpzindia',
+        rating: 5,
+        text: 'I am incredibly grateful to Ashirvad Pathology for their exceptional service and support. The staff here is not only professional but also very compassionate and understanding. They provided me with the right advice and made the entire process smooth and stress-free. Their commitment to patient care is evident in every interaction.',
+        date: new Date(Date.now() - 10 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-6',
+        name: 'Dhatri Trivedi',
+        rating: 5,
+        text: 'This lab provides very prompt and accurate services. The staff is very not only very well trained and experienced but also very helpful and caring. The owner of the lab always goes beyond the limit when in people are in need. He is also very caring and reachable when required. Last but not least, the timings of the lab hours is a boon to public. Keep on doing great eat job! Way to go!',
+        date: new Date(Date.now() - 12 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-7',
+        name: 'Rushikesh Mehta',
+        rating: 5,
+        text: 'Excellent home sample collection service! The staff was very polite, punctual, and professional. The sample was collected hygienically and without any discomfort. Reports were delivered on time and were easy to understand. Very convenient and reliable service, especially for home collection.',
+        date: new Date(Date.now() - 14 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-8',
+        name: 'Palak Patel',
+        rating: 5,
+        text: 'I highly recommend this lab , it has nice staff they attain so softly with respect as service is fast also there are a so many branches so we can find it near by us .',
+        date: new Date(Date.now() - 16 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-9',
+        name: 'Reshmi Munda',
+        rating: 5,
+        text: 'I have been provided with such quick and hassle free cbc reports and response just before a day of my international trip so that I can manage my reports and medication as I asked. Thank you each and everyone who guided me through call and help me with home blood sample pick up.',
         date: new Date(Date.now() - 18 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-10',
+        name: 'Abhishek Sheth',
+        rating: 5,
+        text: 'Very well trained staff. Experts in taking blood sample of kids also. Almost all tests are done here at very economical rate. Discounted rates of other labs are higher than the rack rates of Ashirvad lab randesan, Raksha Medam or any senior staff is always present and reviews reports and consults patients if needed.',
+        date: new Date(Date.now() - 20 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-11',
+        name: 'Mehul Patel',
+        rating: 5,
+        text: 'Good experience, They have good blood collection boy for home visit. Just call and book apointent and he will come at that given time at home. Very well service.',
+        date: new Date(Date.now() - 22 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-12',
+        name: 'Mayur Limbachiya',
+        rating: 5,
+        text: 'Nice work, Team is very responsible to collect blood in home visit. Also they share reports in WhatsApp or mail.',
+        date: new Date(Date.now() - 24 * 86400000).toISOString()
     }
 ];
 
