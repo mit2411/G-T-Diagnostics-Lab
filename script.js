@@ -107,7 +107,7 @@ document.querySelectorAll('.faq-question').forEach(btn => {
 const bookingForm = document.getElementById('booking-form');
 const successPopup = document.getElementById('success-popup');
 
-// ⚠️ G&T Diagnostics Lab ka WhatsApp number (country code + number, no +, no space)
+// ⚠️ G&T Diagnostics Lab WhatsApp number
 const LAB_WHATSAPP_NUMBER = '919998210009';
 
 const dateInput = document.getElementById('date');
@@ -474,7 +474,7 @@ if (reviewForm) {
         };
 
         addReview(review);
-        renderReviews(review.id);  // 🔥 INSTANT UPDATE
+        renderReviews(review.id);
 
         reviewForm.reset();
         selectedRating = 0;
