@@ -51,33 +51,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-/* ===== 5. ANIMATED COUNTERS ===== */
-const counters = document.querySelectorAll('.counter');
-
-function animateCounter(el) {
-    const target = +el.dataset.target;
-    const duration = 1800;
-    const start = performance.now();
-
-    function tick(now) {
-        const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = Math.floor(eased * target).toLocaleString('en-IN');
-        if (progress < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-}
-
-const counterObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            counterObserver.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.4 });
-
-counters.forEach(c => counterObserver.observe(c));
+/* ===== 5. ANIMATED COUNTERS (Removed as per request) ===== */
 
 /* ===== 6. SCROLL REVEAL ===== */
 const revealElements = document.querySelectorAll('.reveal');
@@ -199,7 +173,7 @@ backToTop.addEventListener('click', () => {
    10. LIVE REVIEW SYSTEM
 ═══════════════════════════════════════════════════════════ */
 
-const REVIEWS_KEY = 'gt_lab_reviews_v1';
+const REVIEWS_KEY = 'gt_lab_reviews_v3';
 const MAX_REVIEWS = 50;
 
 const defaultReviews = [
@@ -207,22 +181,29 @@ const defaultReviews = [
         id: 'seed-1',
         name: 'Ramesh Patel',
         rating: 5,
-        text: 'I have been visiting G&T Diagnostics Lab for years. Their reports are always accurate and delivered on time. Staff is polite and professional. Highly recommended!',
-        date: new Date(Date.now() - 2 * 86400000).toISOString()
+        text: 'I am a regular customer of G&T Diagnostics Lab since 2012. I am a cancer patient, and the services here are the best of the best. All the staff are caring and polite. Thank you.',
+        date: new Date(Date.now() - 3 * 86400000).toISOString()
     },
     {
         id: 'seed-2',
         name: 'Sneha Mehta',
         rating: 5,
-        text: 'Reports were delivered before time. Staff very helpful and supportive. Lab is clean and well maintained. Overall a great experience.',
-        date: new Date(Date.now() - 7 * 86400000).toISOString()
+        text: 'Satisfied. Reports were delivered before time. The staff is very helpful, polite, and supportive. The lab is clean and well maintained. Overall a very good experience.',
+        date: new Date(Date.now() - 8 * 86400000).toISOString()
     },
     {
         id: 'seed-3',
         name: 'Jignesh Trivedi',
-        rating: 4,
-        text: 'The convenience of receiving reports on WhatsApp is fantastic. The phlebotomist who came home was very polite and handled everything with care.',
-        date: new Date(Date.now() - 15 * 86400000).toISOString()
+        rating: 5,
+        text: 'I had a great experience with this laboratory in Gandhinagar. The convenience of receiving reports via WhatsApp is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar.',
+        date: new Date(Date.now() - 12 * 86400000).toISOString()
+    },
+    {
+        id: 'seed-4',
+        name: 'Anil Kumar',
+        rating: 3,
+        text: 'Experience is okay, but you should send the report on WhatsApp of the registered mobile number. It is a popular way of communication nowadays, and many people are not comfortable using email IDs.',
+        date: new Date(Date.now() - 20 * 86400000).toISOString()
     }
 ];
 
