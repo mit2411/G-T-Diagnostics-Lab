@@ -3,214 +3,347 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ashirvad Pathology Laboratory - Trusted diagnostic lab in Gandhinagar since 1995. Home sample collection, reports on WhatsApp.">
     <title>Ashirvad Pathology Laboratory | Gandhinagar</title>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- ===== HEADER / NAVBAR ===== -->
+    <!-- ===== TOP BAR ===== -->
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span><i class="fas fa-clock"></i> Mon–Sat: 7:00 AM – 8:00 PM</span>
+            <span><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></span>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
     <header id="header">
         <div class="container nav-container">
-            <div class="logo">
-                <i class="fas fa-flask"></i>
+            <a href="#home" class="logo">
+                <div class="logo-icon"><i class="fas fa-flask"></i></div>
                 <div>
                     <h1>Ashirvad</h1>
                     <span>Pathology Laboratory</span>
                 </div>
-            </div>
+            </a>
             <nav>
                 <ul id="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#testimonials">Testimonials</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="#booking" class="btn-nav">Book a Test</a></li>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#booking" class="btn-nav"><i class="fas fa-calendar-check"></i> Book Test</a></li>
                 </ul>
-                <div class="hamburger" id="hamburger">
-                    <i class="fas fa-bars"></i>
-                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
             </nav>
         </div>
     </header>
 
-    <!-- ===== HERO SECTION ===== -->
+    <!-- ===== HERO ===== -->
     <section id="home" class="hero">
         <div class="container hero-content">
-            <div class="hero-text">
-                <h1>Welcome to <span>Ashirvad Pathology Laboratory</span></h1>
-                <p>Your Trusted Partner in Health for Over 3 Decades – Precision, Care, and Confidence.</p>
+            <div class="hero-text reveal">
+                <span class="badge"><i class="fas fa-award"></i> Serving Since 1995</span>
+                <h1>Trusted Diagnostics for <span>Every Family</span> in Gandhinagar</h1>
+                <p>30+ years of accurate pathology reports, home sample collection, and quick WhatsApp delivery — because your health deserves the best.</p>
                 <div class="hero-buttons">
-                    <a href="#booking" class="btn-primary">Book a Test</a>
-                    <a href="#services" class="btn-secondary">Our Services</a>
+                    <a href="#booking" class="btn-primary"><i class="fas fa-calendar-plus"></i> Book a Test</a>
+                    <a href="https://wa.me/919876543210?text=Hello%20Ashirvad%20Lab%2C%20I%20want%20to%20know%20about%20home%20collection" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+                <div class="hero-trust">
+                    <div><i class="fas fa-check-circle"></i> NABL Standards</div>
+                    <div><i class="fas fa-check-circle"></i> Same-Day Reports</div>
+                    <div><i class="fas fa-check-circle"></i> Free Home Collection</div>
                 </div>
             </div>
-            <div class="hero-image">
-                <i class="fas fa-microscope"></i>
+            <div class="hero-image reveal">
+                <div class="hero-card">
+                    <i class="fas fa-microscope"></i>
+                    <div class="floating-badge badge-1"><i class="fas fa-user-md"></i> Expert Staff</div>
+                    <div class="floating-badge badge-2"><i class="fas fa-bolt"></i> Fast Reports</div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== ABOUT SECTION ===== -->
+    <!-- ===== STATS STRIP ===== -->
+    <div class="stats-strip">
+        <div class="container stats-grid">
+            <div class="stat-box">
+                <h3><span class="counter" data-target="30">0</span>+</h3>
+                <p>Years of Trust</p>
+            </div>
+            <div class="stat-box">
+                <h3><span class="counter" data-target="50000">0</span>+</h3>
+                <p>Happy Patients</p>
+            </div>
+            <div class="stat-box">
+                <h3><span class="counter" data-target="100">0</span>+</h3>
+                <p>Tests Available</p>
+            </div>
+            <div class="stat-box">
+                <h3><span class="counter" data-target="24">0</span>h</h3>
+                <p>Report Delivery</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
     <section id="about" class="about">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title reveal">
                 <h2>About Us</h2>
                 <div class="underline"></div>
             </div>
             <div class="about-content">
-                <div class="about-text">
-                    <p>For nearly three decades, <strong>Ashirvad Pathology Laboratory</strong> has stood as a pillar of trust and scientific excellence for the residents of Gandhinagar.</p>
-                    <p>Our journey began in 1995, born from a vision to establish a pathology laboratory that would consistently deliver high-quality, accurate diagnostic insights while fostering an environment of patient-centric care and respect. This foundational principle has guided our evolution, enabling us to continuously adapt and integrate the latest advancements in laboratory medicine.</p>
+                <div class="about-text reveal">
+                    <p>For nearly three decades, <strong>Ashirvad Pathology Laboratory</strong> has been a pillar of trust and scientific excellence for the residents of Gandhinagar.</p>
+                    <p>Founded in 1995, our vision was to deliver high-quality, accurate diagnostic insights while fostering patient-centric care. From advanced hematology to precise biochemistry, we use modern equipment and trained technicians to ensure every report you receive is reliable.</p>
+                    <ul class="about-points">
+                        <li><i class="fas fa-circle-check"></i> ISO & NABL-aligned quality standards</li>
+                        <li><i class="fas fa-circle-check"></i> Digital reports delivered on WhatsApp & Email</li>
+                        <li><i class="fas fa-circle-check"></i> Free home sample collection in Gandhinagar</li>
+                        <li><i class="fas fa-circle-check"></i> Experienced pathologists & technicians</li>
+                    </ul>
                 </div>
-                <div class="about-stats">
-                    <div class="stat-item">
-                        <h3>30+</h3>
-                        <p>Years of Trust</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>50k+</h3>
-                        <p>Happy Patients</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>100+</h3>
-                        <p>Tests Available</p>
-                    </div>
+                <div class="about-image reveal">
+                    <i class="fas fa-vials"></i>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== SERVICES SECTION ===== -->
+    <!-- ===== SERVICES ===== -->
     <section id="services" class="services">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title reveal">
                 <h2>Our Laboratory Services</h2>
                 <div class="underline"></div>
+                <p class="subtitle">Comprehensive diagnostic tests under one roof</p>
             </div>
             <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card">
-                    <i class="fas fa-tint"></i>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-tint"></i></div>
                     <h3>Hematology</h3>
+                    <p class="service-desc">Analysis of blood to evaluate overall health.</p>
                     <ul>
-                        <li>Analysis of blood samples to evaluate overall health</li>
-                        <li>Helps to diagnose anemia, infections, and blood-related diseases</li>
-                        <li>Detects clotting disorders and abnormalities</li>
-                        <li>Includes common tests like CBC and ESR</li>
+                        <li>Diagnoses anemia, infections, blood disorders</li>
+                        <li>Detects clotting issues & abnormalities</li>
+                        <li>Includes CBC, ESR, blood grouping</li>
                     </ul>
                 </div>
-                <!-- Service 2 -->
-                <div class="service-card">
-                    <i class="fas fa-vial"></i>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-vial"></i></div>
                     <h3>Clinical Biochemistry</h3>
+                    <p class="service-desc">Evaluates blood chemistry for health assessment.</p>
                     <ul>
-                        <li>Evaluates blood chemistry for overall health assessment</li>
-                        <li>Monitors organ function such as liver, kidney, and thyroid</li>
-                        <li>Checks blood sugar levels and metabolic health</li>
-                        <li>Helps in early detection of health issues and ongoing monitoring</li>
+                        <li>Liver, kidney & thyroid function tests</li>
+                        <li>Blood sugar & lipid profile</li>
+                        <li>Early detection & monitoring</li>
                     </ul>
                 </div>
-                <!-- Service 3 -->
-                <div class="service-card">
-                    <i class="fas fa-bacteria"></i>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-disease"></i></div>
                     <h3>Microbiology</h3>
+                    <p class="service-desc">Detects infections caused by bacteria, viruses, fungi.</p>
                     <ul>
-                        <li>Detects infections caused by bacteria, viruses, fungi, and parasites</li>
-                        <li>Uses culture and sensitivity testing methods</li>
-                        <li>Identifies the exact cause of infection</li>
-                        <li>Helps ensure accurate and effective treatment</li>
+                        <li>Culture & sensitivity testing</li>
+                        <li>Identifies exact cause of infection</li>
+                        <li>Ensures accurate treatment</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-heart-pulse"></i></div>
+                    <h3>Hormone Tests</h3>
+                    <p class="service-desc">Complete hormonal health checkups.</p>
+                    <ul>
+                        <li>Thyroid profile (T3, T4, TSH)</li>
+                        <li>Vitamin D & B12</li>
+                        <li>Diabetes & PCOS markers</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Frequently Asked Questions</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I book a home sample collection?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Simply fill the "Book a Test" form on this page. Your request is automatically sent to our WhatsApp. Our team will confirm your slot within 15 minutes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is home collection free?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Home sample collection is 100% free for orders above ₹500 in Gandhinagar.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>When will I get my reports?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most routine reports are delivered within 24 hours on WhatsApp. Specialized tests may take 48–72 hours.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need to fast before the test?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>It depends on the test. For fasting sugar and lipid profile, 8–12 hours fasting is needed. Our staff will guide you when confirming your slot.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
     <section id="testimonials" class="testimonials">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title reveal">
                 <h2>What Our Clients Say</h2>
                 <div class="underline"></div>
             </div>
-            <div class="testimonial-slider">
-                <div class="testimonial-card active">
-                    <i class="fas fa-quote-left"></i>
-                    <p>"I am a regular customer of Ashirvad lab from 2012. I am a cancer patient. Services are best of best. All staffs are caring and polite. Thank you."</p>
-                    <h4>- Patient</h4>
+            <div class="testimonial-slider reveal">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"I have been a regular customer of Ashirvad Lab since 2012. Being a cancer patient, I truly value their care and accuracy. The staff is polite and professional."</p>
+                        <h4>— Ramesh P.</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Reports delivered before time. Staff very helpful and supportive. Lab is clean and well maintained. Overall, a very good experience."</p>
+                        <h4>— Sneha M.</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Getting reports on WhatsApp is so convenient. The staff who came for home collection was very polite and handled everything with care. Highly recommended!"</p>
+                        <h4>— Jignesh T.</h4>
+                    </div>
                 </div>
-                <div class="testimonial-card">
-                    <i class="fas fa-quote-left"></i>
-                    <p>"Satisfied. Reports delivered before time. Staff very helpful, polite and supportive. Lab clean and well maintained. Overall a very good experience."</p>
-                    <h4>- Satisfied Client</h4>
-                </div>
-                <div class="testimonial-card">
-                    <i class="fas fa-quote-left"></i>
-                    <p>"The convenience of receiving reports via WhatsApp is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar."</p>
-                    <h4>- Local Resident</h4>
+                <div class="slider-controls">
+                    <button id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="slider-dots"></div>
+                    <button id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
                 </div>
             </div>
-            <div class="slider-dots" id="slider-dots"></div>
         </div>
     </section>
 
-    <!-- ===== BOOKING SECTION (WhatsApp Integration) ===== -->
+    <!-- ===== BOOKING ===== -->
     <section id="booking" class="booking">
         <div class="container booking-container">
-            <div class="booking-text">
-                <h2>Book a Home Collection</h2>
-                <p>Fill the form and we will connect with you on WhatsApp to confirm your slot.</p>
+            <div class="booking-text reveal">
+                <span class="badge-light"><i class="fas fa-house-medical"></i> Free Home Collection</span>
+                <h2>Book a Home Sample Collection</h2>
+                <p>Fill the form — we'll get your request on WhatsApp instantly and confirm your slot within 15 minutes.</p>
                 <ul class="booking-features">
-                    <li><i class="fas fa-check-circle"></i> Home Sample Collection</li>
-                    <li><i class="fas fa-check-circle"></i> Reports on WhatsApp</li>
-                    <li><i class="fas fa-check-circle"></i> Fasting Instructions Shared</li>
+                    <li><i class="fas fa-circle-check"></i> Free home sample collection</li>
+                    <li><i class="fas fa-circle-check"></i> Reports on WhatsApp & Email</li>
+                    <li><i class="fas fa-circle-check"></i> Fasting instructions shared</li>
+                    <li><i class="fas fa-circle-check"></i> Trained phlebotomists</li>
                 </ul>
             </div>
-            <form id="booking-form" class="booking-form">
-                <input type="text" id="name" placeholder="Your Full Name" required>
-                <input type="tel" id="phone" placeholder="Mobile Number" required>
-                <select id="test-type" required>
-                    <option value="">Select Test / Package</option>
-                    <option value="CBC">CBC (Complete Blood Count)</option>
-                    <option value="Thyroid Profile">Thyroid Profile</option>
-                    <option value="Liver Function Test">Liver Function Test</option>
-                    <option value="Full Body Checkup">Full Body Checkup</option>
-                    <option value="Other">Other</option>
-                </select>
-                <input type="date" id="date" required>
-                <button type="submit" class="btn-primary">Book on WhatsApp</button>
+
+            <form id="booking-form" class="booking-form reveal" novalidate>
+                <h3><i class="fas fa-calendar-check"></i> Quick Booking</h3>
+
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" placeholder="Enter your name" autocomplete="name">
+                    <small class="error" id="err-name"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number *</label>
+                    <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel">
+                    <small class="error" id="err-phone"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="test-type">Test / Package *</label>
+                    <select id="test-type">
+                        <option value="">-- Select Test --</option>
+                        <option value="CBC (Complete Blood Count)">CBC (Complete Blood Count)</option>
+                        <option value="Thyroid Profile">Thyroid Profile</option>
+                        <option value="Liver Function Test">Liver Function Test</option>
+                        <option value="Kidney Function Test">Kidney Function Test</option>
+                        <option value="Lipid Profile">Lipid Profile</option>
+                        <option value="Vitamin D & B12">Vitamin D & B12</option>
+                        <option value="Full Body Checkup">Full Body Checkup</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small class="error" id="err-test"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date">
+                    <small class="error" id="err-date"></small>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fab fa-whatsapp"></i> Send Booking on WhatsApp
+                </button>
+                <p class="form-note"><i class="fas fa-lock"></i> Your details are safe and used only for booking.</p>
             </form>
         </div>
     </section>
 
-    <!-- ===== CONTACT SECTION ===== -->
+    <!-- ===== CONTACT ===== -->
     <section id="contact" class="contact">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title reveal">
                 <h2>Get in Touch</h2>
                 <div class="underline"></div>
-                <p>Ready to elevate your health? Contact us today!</p>
+                <p class="subtitle">We're here to help — reach us any way you like!</p>
             </div>
-            <div class="contact-info">
-                <div class="contact-item">
+            <div class="contact-grid">
+                <a href="https://maps.google.com/?q=Gandhinagar" target="_blank" class="contact-item reveal">
                     <i class="fas fa-map-marker-alt"></i>
-                    <h4>Address</h4>
-                    <p>291, Sky View, Sector 22, Near Gandhinagar Bus Stand, Gandhinagar, Gujarat</p>
-                </div>
-                <div class="contact-item">
+                    <h4>Visit Us</h4>
+                    <p>291, Sky View, Sector 22,<br>Near Bus Stand, Gandhinagar</p>
+                </a>
+                <a href="tel:+919876543210" class="contact-item reveal">
                     <i class="fas fa-phone-alt"></i>
-                    <h4>Phone</h4>
-                    <p>+91 98765 43210</p>
-                </div>
-                <div class="contact-item">
+                    <h4>Call Us</h4>
+                    <p>+91 98765 43210<br>Mon–Sat: 7AM – 8PM</p>
+                </a>
+                <a href="mailto:info@ashirvadpathlab.com" class="contact-item reveal">
                     <i class="fas fa-envelope"></i>
-                    <h4>Email</h4>
-                    <p>info@ashirvadpathlab.com</p>
-                </div>
+                    <h4>Email Us</h4>
+                    <p>info@ashirvadpathlab.com<br>Reply within 24 hours</p>
+                </a>
+                <a href="https://wa.me/919876543210" target="_blank" class="contact-item reveal whatsapp-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h4>WhatsApp</h4>
+                    <p>Quick answers<br>+91 98765 43210</p>
+                </a>
             </div>
         </div>
     </section>
@@ -218,10 +351,43 @@
     <!-- ===== FOOTER ===== -->
     <footer>
         <div class="container footer-content">
+            <div class="footer-col">
+                <h4><i class="fas fa-flask"></i> Ashirvad Pathology Laboratory</h4>
+                <p>Trusted diagnostic care for Gandhinagar families since 1995.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#booking">Book Test</a> · <a href="#contact">Contact</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +91 98765 43210<br><i class="fas fa-envelope"></i> info@ashirvadpathlab.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
             <p>&copy; 2025 Ashirvad Pathology Laboratory. All Rights Reserved.</p>
-            <p>Designed with <i class="fas fa-heart"></i> for better healthcare.</p>
         </div>
     </footer>
+
+    <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/919876543210?text=Hello%20Ashirvad%20Lab" target="_blank" class="floating-wa" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== SUCCESS POPUP ===== -->
+    <div id="success-popup" class="success-popup">
+        <div class="popup-box">
+            <div class="popup-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Booking Ready!</h3>
+            <p>We're opening WhatsApp to send your booking request to our lab. Please tap <strong>"Send"</strong> in WhatsApp to confirm.</p>
+            <div class="popup-loader"></div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
