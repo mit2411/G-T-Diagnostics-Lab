@@ -172,16 +172,17 @@ if (backToTop) {
    10. LIVE REVIEW SYSTEM
 ============================================================ */
 
-const REVIEWS_KEY = 'gt_lab_reviews_v5';
+/* ⚠️ KEY CHANGED v5 → v6 — જેથી જૂનું Ashirvad વાળું cache ના વપરાય */
+const REVIEWS_KEY = 'gt_lab_reviews_v6';
 const MAX_REVIEWS = 50;
 
 const defaultReviews = [
-   {
-    id: 'seed-1',
-    name: 'Maya Pathak',
-    rating: 5,
-    text: 'I am regular customer of G&T Diagnostics Lab since 2012. I am a cancer patient. Services are best of best. All staffs are caring and polite. Thank you',
-    date: new Date(Date.now() - 2 * 86400000).toISOString()
+    {
+        id: 'seed-1',
+        name: 'Maya Pathak',
+        rating: 5,
+        text: 'I am regular customer of G&T Diagnostics Lab since 2012. I am a cancer patient. Services are best of best. All staffs are caring and polite. Thank you',
+        date: new Date(Date.now() - 2 * 86400000).toISOString()
     },
     {
         id: 'seed-2',
@@ -205,11 +206,11 @@ const defaultReviews = [
         date: new Date(Date.now() - 8 * 86400000).toISOString()
     },
     {
-    id: 'seed-5',
-    name: 'Tpzindia',
-    rating: 5,
-    text: 'I am incredibly grateful to G&T Diagnostics Lab for their exceptional service and support. The staff here is not only professional but also very compassionate and understanding. They provided me with the right advice and made the entire process smooth and stress-free. Their commitment to patient care is evident in every interaction.',
-    date: new Date(Date.now() - 10 * 86400000).toISOString()
+        id: 'seed-5',
+        name: 'Tpzindia',
+        rating: 5,
+        text: 'I am incredibly grateful to G&T Diagnostics Lab for their exceptional service and support. The staff here is not only professional but also very compassionate and understanding. They provided me with the right advice and made the entire process smooth and stress-free. Their commitment to patient care is evident in every interaction.',
+        date: new Date(Date.now() - 10 * 86400000).toISOString()
     },
     {
         id: 'seed-6',
@@ -240,11 +241,11 @@ const defaultReviews = [
         date: new Date(Date.now() - 18 * 86400000).toISOString()
     },
     {
-    id: 'seed-10',
-    name: 'Abhishek Sheth',
-    rating: 5,
-    text: 'Very well trained staff. Experts in taking blood sample of kids also. Almost all tests are done here at very economical rate. Discounted rates of other labs are higher than the rack rates of G&T Diagnostics Lab Randesan. Raksha Madam or any senior staff is always present and reviews reports and consults patients if needed.',
-    date: new Date(Date.now() - 20 * 86400000).toISOString()
+        id: 'seed-10',
+        name: 'Abhishek Sheth',
+        rating: 5,
+        text: 'Very well trained staff. Experts in taking blood sample of kids also. Almost all tests are done here at very economical rate. Discounted rates of other labs are higher than the rack rates of G&T Diagnostics Lab Randesan. Raksha Madam or any senior staff is always present and reviews reports and consults patients if needed.',
+        date: new Date(Date.now() - 20 * 86400000).toISOString()
     },
     {
         id: 'seed-11',
