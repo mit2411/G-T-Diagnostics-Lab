@@ -35,7 +35,6 @@
                     <li><a href="#equipment" class="nav-link">Equipment</a></li>
                     <li><a href="#testimonials" class="nav-link">Reviews</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
-                    <li><a href="#booking" class="btn-nav"><i class="fas fa-calendar-check"></i> Book Test</a></li>
                 </ul>
                 <button class="hamburger" id="hamburger" aria-label="Toggle menu">
                     <span></span><span></span><span></span>
@@ -49,11 +48,7 @@
         <div class="container hero-content">
             <div class="hero-text reveal">
                 <h1>Precision Reports.<br><span class="gradient-text">Trusted Care.</span></h1>
-                <p>G&T Diagnostics Lab delivers accurate diagnostic reports with free home sample collection and quick WhatsApp delivery — your health, our priority.</p>
-                <div class="hero-buttons">
-                    <a href="#booking" class="btn-primary"><i class="fas fa-calendar-plus"></i> Book a Test</a>
-                    <a href="https://wa.me/919998210009?text=Hello%20G%26T%20Lab%2C%20I%20want%20to%20know%20about%20home%20collection" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat Now</a>
-                </div>
+                <p>G&T Diagnostics Lab delivers accurate diagnostic reports with free home sample collection and quick delivery — your health, our priority.</p>
                 <div class="hero-trust">
                     <div><i class="fas fa-check-circle"></i> NABL Standards</div>
                     <div><i class="fas fa-check-circle"></i> Same-Day Reports</div>
@@ -87,7 +82,7 @@
                     <p>Our state-of-the-art lab uses calibrated equipment and strict quality protocols to ensure every report you receive is reliable — because when it comes to your health, there's no room for compromise.</p>
                     <ul class="about-points">
                         <li><i class="fas fa-circle-check"></i> ISO & NABL-aligned quality standards</li>
-                        <li><i class="fas fa-circle-check"></i> Digital reports on WhatsApp & Email</li>
+                        <li><i class="fas fa-circle-check"></i> Digital reports on Email</li>
                         <li><i class="fas fa-circle-check"></i> Free home sample collection</li>
                         <li><i class="fas fa-circle-check"></i> Experienced pathologists & technicians</li>
                     </ul>
@@ -133,9 +128,7 @@
                 <p class="subtitle">Clean, hygienic, and patient-friendly environment</p>
             </div>
             <div class="profile-content">
-                <div class="profile-image reveal">
-                    <img src="reception.png" alt="G&T Diagnostics Lab Reception">
-                </div>
+                <!-- Reception Photo Removed -->
                 <div class="profile-text reveal">
                     <h3>Why Choose Us?</h3>
                     <p>We take pride in our infrastructure. Our laboratory is designed to provide maximum comfort to our patients while maintaining the highest standards of hygiene and safety.</p>
@@ -377,61 +370,6 @@
         </div>
     </section>
 
-    <!-- BOOKING -->
-    <section id="booking" class="booking">
-        <div class="container booking-container">
-            <div class="booking-text reveal">
-                <span class="badge-light"><i class="fas fa-house-medical"></i> Free Home Collection</span>
-                <h2>Book Your Home Sample Collection</h2>
-                <p>Fill the form — your request lands on our WhatsApp instantly. We confirm your slot within 15 minutes.</p>
-                <ul class="booking-features">
-                    <li><i class="fas fa-circle-check"></i> Free home sample collection</li>
-                    <li><i class="fas fa-circle-check"></i> Reports on WhatsApp & Email</li>
-                    <li><i class="fas fa-circle-check"></i> Fasting instructions shared</li>
-                    <li><i class="fas fa-circle-check"></i> Trained phlebotomists</li>
-                </ul>
-            </div>
-
-            <form id="booking-form" class="booking-form reveal" novalidate>
-                <h3><i class="fas fa-calendar-check"></i> Quick Booking</h3>
-                <div class="form-group">
-                    <label for="name">Full Name *</label>
-                    <input type="text" id="name" placeholder="Enter your name" autocomplete="name">
-                    <small class="error" id="err-name"></small>
-                </div>
-                <div class="form-group">
-                    <label for="phone">Mobile Number *</label>
-                    <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel">
-                    <small class="error" id="err-phone"></small>
-                </div>
-                <div class="form-group">
-                    <label for="test-type">Test / Package *</label>
-                    <select id="test-type">
-                        <option value="">-- Select Test --</option>
-                        <option value="CBC (Complete Blood Count)">CBC (Complete Blood Count)</option>
-                        <option value="Thyroid Profile">Thyroid Profile</option>
-                        <option value="Liver Function Test">Liver Function Test</option>
-                        <option value="Kidney Function Test">Kidney Function Test</option>
-                        <option value="Lipid Profile">Lipid Profile</option>
-                        <option value="Vitamin D & B12">Vitamin D & B12</option>
-                        <option value="Full Body Checkup">Full Body Checkup</option>
-                        <option value="Other">Other</option>
-                    </select>
-                    <small class="error" id="err-test"></small>
-                </div>
-                <div class="form-group">
-                    <label for="date">Preferred Date *</label>
-                    <input type="date" id="date">
-                    <small class="error" id="err-date"></small>
-                </div>
-                <button type="submit" class="btn-submit">
-                    <i class="fab fa-whatsapp"></i> Send Booking on WhatsApp
-                </button>
-                <p class="form-note"><i class="fas fa-lock"></i> Your details are safe and used only for booking.</p>
-            </form>
-        </div>
-    </section>
-
     <!-- CONTACT -->
     <section id="contact" class="contact">
         <div class="container">
@@ -451,15 +389,10 @@
                     <h4>Call Us</h4>
                     <p>+91 99982 10009<br>Mon–Sat: 8AM – 8PM</p>
                 </a>
-                <a href="mailto:gtdiagnosticslab@gmail.com" class="contact-item reveal">
+                <a href="mailto:help@gandtdiagnosticslab.com" class="contact-item reveal">
                     <i class="fas fa-envelope"></i>
                     <h4>Email Us</h4>
-                    <p>gtdiagnosticslab@gmail.com<br>Reply within 24 hours</p>
-                </a>
-                <a href="https://wa.me/919998210009" target="_blank" class="contact-item reveal whatsapp-card">
-                    <i class="fab fa-whatsapp"></i>
-                    <h4>WhatsApp</h4>
-                    <p>Quick answers<br>+91 99982 10009</p>
+                    <p>help@gandtdiagnosticslab.com<br>Reply within 24 hours</p>
                 </a>
             </div>
         </div>
@@ -476,19 +409,19 @@
             <div class="privacy-content reveal">
                 <div class="privacy-block">
                     <h3><i class="fas fa-shield-halved"></i> Information We Collect</h3>
-                    <p>When you book a test or contact us, we may collect personal information such as your name, phone number, email address, and test details. This information is used solely for processing your booking and delivering your reports.</p>
+                    <p>When you contact us, we may collect personal information such as your name, phone number, email address, and test details. This information is used solely for processing your request and delivering your reports.</p>
                 </div>
                 <div class="privacy-block">
                     <h3><i class="fas fa-lock"></i> How We Use Your Information</h3>
-                    <p>Your information is used to schedule sample collection, generate and deliver diagnostic reports, communicate with you regarding your bookings, and improve our services. We do not sell or share your personal information with third parties for marketing purposes.</p>
+                    <p>Your information is used to schedule sample collection, generate and deliver diagnostic reports, communicate with you regarding your queries, and improve our services. We do not sell or share your personal information with third parties for marketing purposes.</p>
                 </div>
                 <div class="privacy-block">
                     <h3><i class="fas fa-database"></i> Data Security</h3>
-                    <p>We implement strict security measures to protect your personal and medical information. Reports are shared only with authorized recipients via WhatsApp or email as requested by you.</p>
+                    <p>We implement strict security measures to protect your personal and medical information. Reports are shared only with authorized recipients via email as requested by you.</p>
                 </div>
                 <div class="privacy-block">
                     <h3><i class="fas fa-user-check"></i> Your Rights</h3>
-                    <p>You have the right to access, correct, or delete your personal information. To exercise these rights, please contact us at gtdiagnosticslab@gmail.com or call +91 99982 10009.</p>
+                    <p>You have the right to access, correct, or delete your personal information. To exercise these rights, please contact us at help@gandtdiagnosticslab.com or call +91 99982 10009.</p>
                 </div>
                 <div class="privacy-block">
                     <h3><i class="fas fa-phone"></i> Contact Us</h3>
@@ -496,7 +429,7 @@
                     <strong>G&T Diagnostics Lab</strong><br>
                     30, Shree Rang Pearls, Block D, Randesan, Gandhinagar-382009<br>
                     Phone: +91 99982 10009<br>
-                    Email: gtdiagnosticslab@gmail.com</p>
+                    Email: help@gandtdiagnosticslab.com</p>
                 </div>
             </div>
         </div>
@@ -511,11 +444,11 @@
             </div>
             <div class="footer-col">
                 <h4>Quick Links</h4>
-                <p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#booking">Book Test</a> · <a href="#contact">Contact</a></p>
+                <p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#contact">Contact</a></p>
             </div>
             <div class="footer-col">
                 <h4>Contact</h4>
-                <p><i class="fas fa-phone"></i> +91 99982 10009<br><i class="fas fa-envelope"></i> gtdiagnosticslab@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +91 99982 10009<br><i class="fas fa-envelope"></i> help@gandtdiagnosticslab.com</p>
             </div>
         </div>
         <div class="footer-bottom">
@@ -523,25 +456,10 @@
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP -->
-    <a href="https://wa.me/919998210009?text=Hello%20G%26T%20Lab" target="_blank" class="floating-wa" aria-label="Chat on WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
     <!-- BACK TO TOP -->
     <button id="backToTop" class="back-to-top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
     </button>
-
-    <!-- SUCCESS POPUP -->
-    <div id="success-popup" class="success-popup">
-        <div class="popup-box">
-            <div class="popup-icon"><i class="fas fa-check-circle"></i></div>
-            <h3>Booking Ready!</h3>
-            <p>Opening WhatsApp to send your booking request. Please tap <strong>"Send"</strong> in WhatsApp to confirm.</p>
-            <div class="popup-loader"></div>
-        </div>
-    </div>
 
     <script src="script.js"></script>
 </body>
