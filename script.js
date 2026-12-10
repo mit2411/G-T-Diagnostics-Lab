@@ -70,93 +70,6 @@ if (revealElements.length) {
     revealElements.forEach(el => revealObserver.observe(el));
 }
 
-/* ===== 8. BOOKING FORM (WhatsApp) ===== */
-const bookingForm = document.getElementById('booking-form');
-const successPopup = document.getElementById('success-popup');
-const LAB_WHATSAPP_NUMBER = '919998210009';
-
-if (bookingForm) {
-    const dateInput = document.getElementById('date');
-    const today = new Date().toISOString().split('T')[0];
-    if (dateInput) dateInput.min = today;
-
-    const phoneInput = document.getElementById('phone');
-    if (phoneInput) {
-        phoneInput.addEventListener('input', () => {
-            phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 10);
-        });
-    }
-
-    function setError(id, msg) {
-        const errEl = document.getElementById('err-' + id);
-        const inputEl = document.getElementById(id);
-        if (errEl) errEl.textContent = msg || '';
-        if (inputEl) inputEl.classList.toggle('invalid', !!msg);
-    }
-
-    function clearBookingErrors() {
-        ['name', 'phone', 'test', 'date'].forEach(id => setError(id, ''));
-    }
-
-    function validateBooking() {
-        clearBookingErrors();
-        let valid = true;
-        const name = document.getElementById('name').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const test = document.getElementById('test-type').value;
-        const date = document.getElementById('date').value;
-
-        if (name.length < 3) { setError('name', 'Please enter your full name (min 3 characters).'); valid = false; }
-        if (!/^[6-9]\d{9}$/.test(phone)) { setError('phone', 'Enter a valid 10-digit Indian mobile number.'); valid = false; }
-        if (!test) { setError('test', 'Please select a test.'); valid = false; }
-        if (!date) { setError('date', 'Choose a date.'); valid = false; }
-        else if (date < today) { setError('date', 'Date cannot be in the past.'); valid = false; }
-
-        return valid;
-    }
-
-    bookingForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        if (!validateBooking()) {
-            const firstErr = bookingForm.querySelector('.invalid');
-            if (firstErr) firstErr.focus();
-            return;
-        }
-
-        const name = document.getElementById('name').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const test = document.getElementById('test-type').value;
-        const date = document.getElementById('date').value;
-        const prettyDate = new Date(date).toLocaleDateString('en-IN', {
-            day: '2-digit', month: 'short', year: 'numeric'
-        });
-
-        const message =
-            `*New Booking — G&T Diagnostics Lab*%0A%0A` +
-            `👤 *Name:* ${name}%0A` +
-            `📱 *Phone:* ${phone}%0A` +
-            `🧪 *Test:* ${test}%0A` +
-            `📅 *Date:* ${prettyDate}%0A%0A` +
-            `Please confirm my home collection slot.`;
-
-        const waURL = `https://wa.me/${LAB_WHATSAPP_NUMBER}?text=${message}`;
-
-        if (successPopup) successPopup.classList.add('show');
-        setTimeout(() => {
-            window.open(waURL, '_blank');
-            if (successPopup) successPopup.classList.remove('show');
-            bookingForm.reset();
-            clearBookingErrors();
-        }, 1800);
-    });
-
-    if (successPopup) {
-        successPopup.addEventListener('click', (e) => {
-            if (e.target === successPopup) successPopup.classList.remove('show');
-        });
-    }
-}
-
 /* ===== 9. BACK TO TOP ===== */
 const backToTop = document.getElementById('backToTop');
 if (backToTop) {
@@ -172,7 +85,6 @@ if (backToTop) {
    10. LIVE REVIEW SYSTEM
 ============================================================ */
 
-/* ⚠️ KEY CHANGED v5 → v6 — જેથી જૂનું Ashirvad વાળું cache ના વપરાય */
 const REVIEWS_KEY = 'gt_lab_reviews_v6';
 const MAX_REVIEWS = 50;
 
@@ -195,14 +107,14 @@ const defaultReviews = [
         id: 'seed-3',
         name: 'Kuldeep Rathod',
         rating: 5,
-        text: 'I had a great experience with this laboratory in Gandhinagar. The convenience of receiving reports via WhatsApp is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar.',
+        text: 'I had a great experience with this laboratory in Gandhinagar. The convenience of receiving reports is fantastic. The staff who came to collect the samples were very polite and handled the process with care. This is definitely one of the most trustworthy laboratories in Gandhinagar.',
         date: new Date(Date.now() - 6 * 86400000).toISOString()
     },
     {
         id: 'seed-4',
         name: 'Manoj Thakker',
         rating: 5,
-        text: 'Experience is ok, but you should send the report on WhatsApp of registered mobile number as it is a popular way of communication now a days and generally many people neither have email addresses nor they are that much comfortable in using the mail ID.',
+        text: 'Experience is ok, but you should send the report on email of registered mobile number as it is a popular way of communication now a days and generally many people neither have email addresses nor they are that much comfortable in using the mail ID.',
         date: new Date(Date.now() - 8 * 86400000).toISOString()
     },
     {
@@ -258,7 +170,7 @@ const defaultReviews = [
         id: 'seed-12',
         name: 'Mayur Limbachiya',
         rating: 5,
-        text: 'Nice work, Team is very responsible to collect blood in home visit. Also they share reports in WhatsApp or mail.',
+        text: 'Nice work, Team is very responsible to collect blood in home visit. Also they share reports in mail.',
         date: new Date(Date.now() - 24 * 86400000).toISOString()
     }
 ];
