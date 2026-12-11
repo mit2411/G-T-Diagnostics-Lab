@@ -90,13 +90,6 @@ const MAX_REVIEWS = 50;
 
 const defaultReviews = [
     {
-        id: 'seed-1',
-        name: 'Maya Pathak',
-        rating: 5,
-        text: 'I am regular customer of G&T Diagnostics Lab since 2012. I am a cancer patient. Services are best of best. All staffs are caring and polite. Thank you',
-        date: new Date(Date.now() - 2 * 86400000).toISOString()
-    },
-    {
         id: 'seed-2',
         name: 'Hitesh Shamwani',
         rating: 5,
