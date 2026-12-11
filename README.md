@@ -15,4 +15,4 @@ This is a static frontend website built using HTML, CSS, and JavaScript. It is d
 - This code is shared on GitHub strictly for **portfolio and demonstration purposes only**.
 - No permission is granted to copy, modify, distribute, or reuse any part of this code without explicit written consent.
 
-© 2026 [Tumhara Naam]. All Rights Reserved.
+© 2026 Maulik Patel. All Rights Reserved.
