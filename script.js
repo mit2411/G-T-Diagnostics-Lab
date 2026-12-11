@@ -85,7 +85,7 @@ if (backToTop) {
    10. LIVE REVIEW SYSTEM
 ============================================================ */
 
-const REVIEWS_KEY = 'gt_lab_reviews_v6';
+const REVIEWS_KEY = 'gt_lab_reviews_v7';
 const MAX_REVIEWS = 50;
 
 const defaultReviews = [
